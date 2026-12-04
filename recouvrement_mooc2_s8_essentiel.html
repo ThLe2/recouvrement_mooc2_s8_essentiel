@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>L'essentiel à retenir — Recouvrement — MOOC 2 · L'exécution du titre exécutoire</title>
+<style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}thead th:first-child{width:22%}
+@page{size:A4;margin:12mm 12mm 16mm;@bottom-center{content:"TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A";font-family:Nunito,Helvetica,Arial,sans-serif;font-size:8pt;color:#8A7A85}}
+@media print{footer{display:none}.enc,tr,.etape,ul.p li{break-inside:avoid}.carte{padding:12px 16px;margin:10px 0}h2{break-after:avoid}body{font-size:10.5pt}.wrap{padding-bottom:0}h2{margin-top:18px}}
+.etapes{list-style:none;padding:0;margin:8px 0;counter-reset:e}
+.etape{padding:10px 0 10px 44px;border-bottom:1px solid var(--filet);position:relative}
+.etape:last-child{border-bottom:none}
+.etape .n{position:absolute;left:0;top:10px;width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background:var(--prune);color:#fff;font-weight:800}
+.etape .t{font-weight:800;color:var(--prune-fonce);display:inline}
+.etape .d{font-size:14.8px;margin-top:3px}
+.etape .delai{display:inline-block;margin-left:10px;font-size:12.5px;font-weight:700;color:#8A6418;background:#FCF8F0;border:1px solid #EEDDB8;border-radius:12px;padding:1px 10px}
+ul.p{margin:6px 0;padding-left:20px}ul.p li{margin:5px 0}
+</style></head>
+<body>
+<header class="bandeau"><div class="wrap">
+ <div class="chapitre">Recouvrement — MOOC 2 · L'exécution du titre exécutoire</div><h1>L'essentiel à retenir</h1><p class="sous">Les voies d'exécution forcée et la distribution des deniers</p>
+</div></header>
+<div class="wrap">
+<a class="dl" href="recouvrement_mooc2_s8_essentiel.pdf" download>⬇ Télécharger la fiche en PDF</a>
+
+<h2><span class="num">1 ·</span>Le cadre de l'exécution forcée</h2>
+<div class="carte"><ul class="p">
+<li>Tout créancier peut contraindre son débiteur défaillant à exécuter ses obligations, sur la base d'un <b>titre exécutoire</b>, au besoin avec le concours de la force publique (art. L. 111-1 CPCE). <b>Proportionnalité</b> : les mesures ne doivent pas excéder ce qui est nécessaire pour obtenir le paiement (art. L. 111-7).</li>
+<li>Le <b>juge de l'exécution (JEX)</b> tranche les difficultés et contestations de l'exécution, les mesures conservatoires et la saisie immobilière. Il ne peut ni modifier le dispositif du titre, ni en suspendre l'exécution ; il peut toutefois accorder un délai de grâce après le commandement ou l'acte de saisie (art. R. 121-1). Appel sous 15 jours, non suspensif (art. R. 121-20 et R. 121-21), sauf sursis accordé par le premier président de la cour d'appel (art. R. 121-22).</li>
+<li>Le <b>commissaire de justice</b> (fusion des huissiers et des commissaires-priseurs depuis le 1er juillet 2022) a le monopole de l'exécution forcée (art. L. 122-1), un accès direct aux informations sur le débiteur (art. L. 152-1 et L. 152-2) et peut requérir la force publique (art. L. 153-2).</li>
+<li>Conditions : une créance <b>liquide et exigible</b> (art. L. 111-2 et L. 111-6), constatée par un <b>titre exécutoire</b> de la liste exhaustive de l'art. L. 111-3.</li>
+</ul></div>
+
+<h2><span class="num">2 ·</span>Ce qu'on peut saisir, et ce qu'on ne peut pas saisir</h2>
+<div class="carte"><ul class="p">
+<li>Principe : tous les biens du débiteur répondent de ses dettes (art. 2284 et 2285 C. civ.).</li>
+<li>Insaisissables : biens mobiliers nécessaires à la vie et au travail du débiteur et de sa famille (art. L. 112-2 CPCE), créances alimentaires, RSA, prestations sociales.</li>
+<li><b>Solde bancaire insaisissable (SBI)</b> : une somme égale au RSA d'une personne seule est laissée d'office au débiteur personne physique lors d'une saisie sur compte (art. L. 162-2) — 651,69 € depuis le 1er avril 2026.</li>
+<li>Résidence principale de l'entrepreneur individuel : insaisissable de plein droit par ses créanciers professionnels, sauf renonciation (art. L. 526-1 C. com.).</li>
+</ul></div>
+
+<h2><span class="num">3 ·</span>L'astreinte, un moyen de pression</h2>
+<div class="carte"><ul class="p">
+<li>Condamnation à payer une somme par jour de retard, jusqu'à l'exécution ; indépendante des dommages-intérêts (art. L. 131-1 et L. 131-2). Elle vise surtout les obligations de faire.</li>
+<li><b>Provisoire</b> (par défaut) : liquidée selon le comportement du débiteur et ses difficultés (art. L. 131-4). <b>Définitive</b> : seulement après une provisoire, pour une durée déterminée, taux non modifiable à la liquidation (art. L. 131-2 et L. 131-4).</li>
+<li>Provisoire ou définitive, l'astreinte est supprimée en tout ou partie si l'inexécution ou le retard provient, en tout ou partie, d'une cause étrangère (art. L. 131-4).</li>
+<li>Prononcée par tout juge, même d'office, ou par le JEX ; liquidée par le JEX, sauf si le juge qui l'a prononcée reste saisi ou s'en est réservé le pouvoir (art. L. 131-3).</li>
+</ul></div>
+
+<h2><span class="num">4 ·</span>Les saisies</h2>
+<div class="carte"><ul class="p">
+<li><b>Saisie-attribution</b> : saisir les créances du débiteur chez un tiers (banque, client…). <b>Effet attributif immédiat</b> dès la signification (art. L. 211-2) ; une saisie conservatoire antérieure garde toutefois sa préférence (art. L. 523-1). Le tiers saisi déclare sur-le-champ ; si l'acte est signifié par voie électronique, au plus tard le premier jour ouvré suivant (art. L. 211-3 et R. 211-4). Sans motif légitime, le tiers qui ne déclare pas peut être condamné à payer les sommes saisies ; une déclaration inexacte ou mensongère expose à des dommages-intérêts (art. R. 211-5). Saisies signifiées le même jour au même tiers : réputées simultanées, les créanciers viennent en concours (art. L. 211-2). Dénonciation au débiteur sous 8 jours à peine de caducité (art. R. 211-3). Contestation dans le mois devant le JEX du lieu où demeure le débiteur, dénoncée, à peine d'irrecevabilité, le jour même ou au plus tard le premier jour ouvrable suivant, par lettre recommandée avec demande d'avis de réception, au commissaire de justice qui a saisi ; le tiers saisi en est informé par lettre simple (art. R. 211-10 et R. 211-11). Compte bancaire : SBI et régularisation des opérations en cours sous 15 jours ouvrables (art. L. 162-1).</li>
+<li><b>Saisie-vente</b> (meubles corporels) : commandement de payer, puis saisie au moins 8 jours après (art. R. 221-1) ; l'acte de saisie rend les biens indisponibles ; 1 mois pour la vente amiable (art. L. 221-3), à défaut vente aux enchères. Créance non alimentaire inférieure à 535 € en principal, biens au domicile : seulement après échec d'une saisie sur compte ou sur rémunérations, sauf autorisation du JEX (art. L. 221-2 et R. 221-2).</li>
+<li><b>Saisie immobilière</b> : avocat obligatoire (art. R. 311-4), JEX du lieu de l'immeuble. Commandement valant saisie, publié dans les 2 mois (art. R. 321-6) ; assignation à l'audience d'orientation dans les 2 mois de la publication (art. R. 322-4) ; le JEX autorise la vente amiable ou ordonne la vente forcée ; appel du jugement d'orientation sous 15 jours. Protections : usage du bien jusqu'à la vente, mise à prix fixée par le créancier mais contestable si manifestement insuffisante (art. L. 322-6), surenchère d'au moins un dixième du prix principal, sous 10 jours, par avocat (art. R. 322-50 et R. 322-51).</li>
+<li><b>Saisie des rémunérations</b> (réforme du 1er juillet 2025) : menée par le commissaire de justice. Commandement de payer inscrit au registre numérique (1 mois pour payer, s'accorder ou contester ; seule une contestation dans ce mois suspend la procédure) → procès-verbal de saisie à l'employeur sous 3 mois → dénonciation au débiteur sous 8 jours, à peine de caducité (art. R. 212-1-15) → renseignements de l'employeur sous 15 jours → retenue mensuelle reversée au commissaire de justice répartiteur. Barème sur le net (barème 2026 : décret n° 2025-1299 du 24 décembre 2025) ; il reste toujours au salarié le RSA d'une personne seule.</li>
+</ul></div>
+
+<h2><span class="num">5 ·</span>La distribution des deniers</h2>
+<div class="carte"><ul class="p">
+<li>Plusieurs créanciers en concours : distribution <b>amiable</b> (accord de tous ; pour un immeuble, l'accord est soumis à l'homologation du JEX) ou <b>judiciaire</b>. Projet de répartition établi par le commissaire de justice (meubles, art. R. 251-1 et s.) ou par l'avocat du créancier poursuivant (immeuble, art. L. 331-1 et R. 331-1 et s.) ; le JEX tranche les contestations.</li>
+<li>Ordre de principe sur le prix d'un <b>immeuble</b> : 1. frais de justice · 2. salaires (privilège des salariés, art. 2331 et 2377 C. civ.) · 3. créanciers inscrits (hypothèques, y compris l'hypothèque légale du Trésor, art. 1929 ter CGI) selon la date d'inscription · en dernier : les chirographaires, au marc l'euro. Sur le prix de <b>meubles</b>, les rangs diffèrent : le privilège général du Trésor, qui ne porte que sur les meubles, a son propre rang fixé par le CGI.</li>
+<li>En procédure collective : règles du Code de commerce, organes de la procédure, déclaration de créance obligatoire ; le « superprivilège » des salaires y joue (art. L. 3253-2 C. trav.).</li>
+</ul></div>
+
+<div class="enc"><span class="t">LE FIL ROUGE — LA STRATÉGIE DE RECOUVREMENT</span>
+1. Commencer par la saisie-attribution (rapide, peu coûteuse, effet immédiat).<br>
+2. En parallèle, examiner une hypothèque judiciaire conservatoire si la créance paraît fondée en son principe et que son recouvrement est menacé (art. L. 511-1 CPCE), en respectant les formalités applicables.<br>
+3. Envisager la saisie immobilière si la créance est importante et que l'immeuble est l'actif principal.<br>
+4. Recourir à la saisie des rémunérations en complément, pour les débiteurs salariés.<br>
+5. Mobiliser l'astreinte pour les obligations de faire (restitution, communication de pièces).</div>
+<p style="font-size:13px;color:var(--gris-moyen)">Montants à jour au 4 décembre 2026 : ils évoluent chaque année (RSA au 1er avril, barème des saisies au 1er janvier).</p>
+
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</div>
+</body></html>
